@@ -6,16 +6,20 @@ across sessions.
 
 ## Status
 
-✅ **Playable.** Core game modes implemented; not yet published to Play Store.
+✅ **Playable.** Core game modes implemented; development paused.
+
+**Note:** Development is currently on hold. After switching to an ARM-based 
+laptop and not owning an Android device, the lack of emulator options made continued development difficult. A future rewrite in Flutter (to target both iOS 
+and Android) is under consideration.
 
 ## Features
 
 - **Four game modes:**
   - **Casual** — relaxed practice with no pressure
-  - **Practice** — focused training on specific operation types
+  - **Practice** — focused training play until you quit. Simple statistics after session
   - **Time Attack** — solve as many problems as possible before time runs out
-  - **Survival** — one wrong answer ends the session
-- Configurable difficulty levels
+  - **Survival** — You are given 3 lives. Try to survive as long as possible
+- Configurable difficulty levels and number of problems
 - Score tracking and session feedback
 - Clean Jetpack Compose UI with Material 3 theming
 
@@ -77,7 +81,10 @@ Output: `app/build/outputs/apk/debug/app-debug.apk`
 
 ## Roadmap
 
-- [ ] Publish to Google Play Store
+Development is currently paused. If resumed, likely directions include:
+
+- [ ] Rewrite in Flutter for cross-platform (iOS + Android) support
+- [ ] Publish to stores (Play Store / App Store)
 - [ ] Session history and statistics
 - [ ] Customizable problem ranges per game mode
 - [ ] Accessibility improvements
